@@ -1,0 +1,1 @@
+Open index.html in a browser. Add your songs as song1.mp3, song2.mp3, song3.mp3.
